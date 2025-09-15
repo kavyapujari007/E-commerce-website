@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style type="text/css">
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      header {
+        color: white;
+        font-size: larger;
+        text-align: center;
+        position: fixed;
+        top: 0px;
+        left: 0px;
+        right: 0px;
+      }
+      header a {
+        color: white;
+      }
+      h2 {
+        text-align: center;
+        margin-top: 122px;
+      }
+      p b {
+        font-size: small;
+        color: red;
+      }
+      .product-container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-top: 20px;
+      }
+      .product {
+        width: 300px;
+        margin: 15px;
+        text-align: center;
+        border: 1px solid #ccc;
+        border-radius: 10px;
+        padding: 10px;
+        box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+      }
+
+      .product img {
+        width: 100%;
+        height: auto;
+        border-radius: 6px;
+      }
+
+      .product h3 {
+        margin: 10px 0 5px;
+      }
+      .product a {
+        text-decoration: none;
+        color: black;
+      }
+      form {
+        width: 400px;
+        margin: 30px auto;
+        padding: 20px;
+        background-color: mistyrose;
+        border: 2px solid gray;
+        border-radius: 10px;
+      }
+
+      form label {
+        display: block;
+        margin-bottom: 5px;
+        color: black;
+        font-weight: bold;
+      }
+
+      form input,
+      form textarea {
+        width: 100%;
+        padding: 8px;
+        margin-bottom: 10px;
+        border: 1px solid gray;
+        border-radius: 5px;
+      }
+
+      form input[type="submit"] {
+        background-color: pink;
+        color: black;
+        border: none;
+        cursor: pointer;
+        font-weight: bold;
+      }
+
+      form input[type="submit"]:hover {
+        background-color: lightpink;
+      }
+      p del {
+        color: rgb(136, 127, 127);
+      }
+    </style>
+  </head>
+  <header style="background-color: rgb(206, 133, 172)">
+    <h1>WELCOME TO KSHOPS</h1>
+    <a href="#">Home</a>
+    <a href="#">About us</a>
+    <a href="#">Products</a>
+    <a href="#">Contact us</a>
+  </header>
+  <body>
+    <h2>Check out these cool fits from Levi's for women:</h2>
+    <div class="product-container">
+      <div class="product">
+        <a
+          href="https://levi.in/products/womens-high-rise-726-flared-fit-jeans-a39400024?srsltid=AfmBOopeLdKUaDW1uQl__qfuzMvMT5G9G7W-_q9ENJrzdGb4ONofSgMj"
+        >
+          <img
+            src="https://levi.in/cdn/shop/files/A39400024_01_Style_Shot_94688824-4c95-4981-80fe-d2641cb5fba5.jpg?v=1712743113"
+            alt="jeans women"
+            width="420"
+            height="500"
+            title="women's straight fit jeans"
+          />
+          <h3>Women's Straight Fit Jeans</h3>
+          <p>₹599.70 <del>₹1,999</del><b>70% off</b></p>
+        </a>
+      </div>
+      <div class="product">
+        <a
+          href="https://www.myntra.com/jeans/levis/levis-women-straight-fit-high-rise-light-fade-stretchable-jeans/25806796/buy"
+        >
+          <img
+            src="https://assets.myntassets.com/w_412,q_60,dpr_2,fl_progressive/assets/images/25806796/2024/2/1/d9d9bea9-b1d4-47e8-8208-d3bb4a676b241706777461434-Levis-Women-Jeans-5621706777460216-1.jpg"
+            alt="jeans straight fit"
+            height="500"
+            width="420"
+            title="women's staright fit jeans"
+          />
+          <h3>Women's straight fit jeans</h3>
+          <p>₹1,400 <del>₹2,000</del><b>70% off</b></p>
+        </a>
+      </div>
+      <div class="product">
+        <a
+          href="https://www.levi.com/GB/en_GB/clothing/women/jeans/flare/c/levi_clothing_women_jeans_flare?srsltid=AfmBOoruUknubGdRk3gg4RmxJAPt3ztafxaO8JwuWuQf7hXpfqkU-ydl"
+        >
+          <img
+            src="http://lsco.scene7.com/is/image/lsco/A75030008-dynamic1-pdp?fmt=jpeg&qlt=70&resMode=sharp2&fit=crop,1&op_usm=0.6,0.6,8&wid=1120&hei=1494"
+            alt="women flared"
+            width="420"
+            height="500"
+            title="women's flared jeans"
+          />
+          <h3>Women's flared jeans</h3>
+          <p>₹749.70 <del>₹2,499</del><b>70% off</b></p>
+        </a>
+      </div>
+    </div>
+    <form>
+      <fieldset>
+        <legend>Reviews</legend>
+
+        <label for="file">Upload a picture:</label>
+        <input type="file" id="file" />
+
+        <textarea
+          id="message"
+          rows="4"
+          placeholder="Type your message here..."
+        ></textarea>
+
+        <input type="submit" value="Post Review" />
+      </fieldset>
+    </form>
+    <form>
+      <h2>Get in Touch</h2>
+      <label for="name">Name:</label>
+      <input type="text" id="name" placeholder="Enter your name" required />
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" placeholder="Enter your email" required />
+
+      <label for="message">Message:</label>
+      <textarea
+        id="contact-message"
+        rows="4"
+        placeholder="Type your message here..."
+        required
+      ></textarea>
+
+      <input type="submit" value="Submit" />
+    </form>
+    <footer>&copy; 2011 Kshops</footer>
+  </body>
+</html>
